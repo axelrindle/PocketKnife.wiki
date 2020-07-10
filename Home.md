@@ -1,0 +1,1 @@
+[Documentation moved to the website](https://axelrindle.github.io/PocketKnife)
